@@ -1,0 +1,26 @@
+{
+  "name": "PláticaMX – Mexicansk Spansk B1",
+  "short_name": "PláticaMX",
+  "description": "Daglig træner i mexicansk spansk (B1) med samtale, udtale- og grammatikscore, Anki-orddatabase og 15-minutters tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF7F2",
+  "theme_color": "#C85A32",
+  "lang": "da",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
